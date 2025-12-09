@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<!-- Website template by freewebsitetemplates.com -->
+<head>
+	<title>Football Hub</title>
+	<meta charset="utf-8">
+	<link href="css/style.css" rel="stylesheet" type="text/css">
+	<!--[if IE 7]>
+		<link href="css/ie7.css" rel="stylesheet" type="text/css">
+	<![endif]-->
+	<script>
+    window.onload = function() {
+        alert("Welcome Mr. FATHI to our Sporting center!");
+    };
+</script>
+</head>
+<div style="text-align:center; margin:20px 0;">
+    <button onclick="newOffers()" 
+        style="padding:20px 20px; background:#d35400; color:white; border:none; border-radius:6px;">
+        Click for New Offers
+    </button>
+    <p id="tasteResult" style="margin-top:15px;"></p>
+</div>
+
+<script>
+    function newOffers() {
+        let foods = ["Ankle boot", "Shin Pad", "Leg guard", "Bat"];
+        let item = foods[Math.floor(Math.random() * foods.length)];
+        document.getElementById("tasteResult").innerText = "Buy: " + item;
+		document.getElementById("tasteResult").style.color = "white";
+    }
+</script>
+
+<div id="greeting"></div>
+
+	<div id="greeting"></div>
+<button onclick="greetUser()">Click to greet yourself!</button>
+
+<script>
+    function greetUser() {
+        let name = prompt("Enter your name:");
+        if(name) {
+            document.getElementById("greeting").innerText = "Hello, " + name + "! We serve you the best quality products!";
+			document.getElementById("greeting").style.color = "white";
+        }
+    }
+</script>
+<p style="color: white;">
+    Original template: 
+    <a href="https://freewebsitetemplates.com/preview/sportinggoodswebtemplate/index.html" style="color: white;">
+        Football Hub
+    </a>
+</p>
+<body>
+	<div id="header">
+		<div>
+			<a href="index.html"><img class="logo" src="images/logo.png" width="477" height="220" alt=""> </a>
+			<ul class="navigation">
+				<li>
+					<a class="active" href="index.html">Home</a>
+				</li>
+				<li>
+					<a href="products.html">Products</a>
+				</li>
+				<li>
+					<a href="about.html">About</a>
+				</li>
+				<li>
+					<a href="blog.html">Blog</a>
+				</li>
+			</ul>
+		</div>
+	</div>
+	
+
+	<div id="body">
+		<div id="featured"> <a href="index.html"><img src="images/pasalss.png" width="974" height="400" alt=""> </a>
+			<ul>
+				<li class="first">
+					<h2>Free delivery within 24 hours</h2>
+					<a href="index.html" class="button">Get now!</a>
+				</li>
+				<li>
+					<a href="index.html"><img src="images/discount.png" width="75" height="62" alt=""></a>
+					<h1>Christmas Sale</h1>
+				</li>
+				<li class="last">
+					<h3>DEAL</h3>
+					<p>
+						<span>Dec</span> 1 - 31, 2025
+					</p>
+				</li>
+			</ul>
+		</div>
+	</div>
+	<div id="footer">
+		<div>
+			<div class="section">
+				<div>
+					<div>
+						<ul>
+							<li class="first">
+								<h2>Blog</h2>
+								<p>
+									 Stay updated with the latest football news, gear reviews, and training tips.<a href="blog.html" class="readmore">(more)</a>
+								</p>
+							</li>
+							<li>
+								<h2>get in touch</h2>
+								<ul class="connect">
+									<li>
+										<a href="http://www.freewebsitetemplates.com/go/facebook/" class="facebook">&nbsp;</a>
+									</li>
+									<li>
+										<a href="http://www.freewebsitetemplates.com/go/twitter/" class="twitter">&nbsp;</a>
+									</li>
+									<li>
+										<a href="http://www.freewebsitetemplates.com/misc/contact" class="googleplus">&nbsp;</a>
+									</li>
+								</ul>
+							</li>
+						</ul>
+					</div>
+				</div>
+			</div>
+			<div class="footnote">
+				<p>
+					&copy; Copyright 2012. All rights reserved.
+				</p>
+			</div>
+		</div>
+	</div>
+	<footer style="color: white;font-size: 40px;">
+    Thapa Magar Prerana | ID: 24224038
+</footer>
+
+</body>
+</html>
